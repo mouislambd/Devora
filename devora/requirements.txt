@@ -1,0 +1,25 @@
+# DEVORA - Intelligent Resource & Asset Management System
+# Stable, mutually compatible dependencies (Python 3.11+; tested on Python 3.13)
+
+# Web framework + server
+fastapi>=0.110,<1.0
+uvicorn[standard]>=0.29,<1.0
+
+# ORM / database
+sqlalchemy>=2.0,<2.2
+psycopg[binary]>=3.1,<4.0
+alembic>=1.13,<2.0
+
+# Validation
+pydantic[email]>=2.0,<3.0
+
+# Authentication
+bcrypt>=4.0,<6.0
+PyJWT>=2.8,<3.0
+
+# Configuration
+python-dotenv>=1.0,<2.0
+
+# Testing
+pytest>=7.4,<10.0
+httpx>=0.25,<1.0
